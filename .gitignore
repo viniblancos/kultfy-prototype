@@ -1,0 +1,28 @@
+# SO files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
+
+# logs and temp
+*.log
+tmp/
+temp/
+.cache/
+
+# local environments and variables
+.env
+.env.*
+
+# local utility
+node_modules/
