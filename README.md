@@ -1,0 +1,1 @@
+# Kultfy — Protótipo Mobile (MVP)
