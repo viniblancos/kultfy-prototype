@@ -1,0 +1,44 @@
+:root {
+  /* Marca (extraído do logo Kultfy) */
+  --color-primary: #8E00C8;
+  --color-primary-dark: #6D009B;
+  --color-primary-soft: #F5E6FA;
+
+  /* Neutros */
+  --color-bg: #F8F7FA;
+  --color-surface: #FFFFFF;
+  --color-border: #E8E4EE;
+  --color-text-primary: #1B1523;
+  --color-text-secondary: #625B6B;
+
+  /* Semânticas */
+  --color-success: #16A34A;
+  --color-success-soft: #DCFCE7;
+  --color-warning: #D97706;
+  --color-warning-soft: #FEF3C7;
+  --color-danger: #DC2626;
+  --color-danger-soft: #FEE2E2;
+
+  /* Tipografia */
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Raios de borda */
+  --radius-card: 16px;
+  --radius-button: 12px;
+  --radius-pill: 999px;
+  --radius-device: 28px;
+
+  /* Dimensões do App Shell */
+  --app-max-width: 430px;
+  --topbar-height: 56px;
+  --bottomnav-height: 68px;
+  --touch-min: 48px;
+
+  /* Sombras */
+  --shadow-xs: 0 1px 3px rgba(27, 21, 35, 0.05);
+  --shadow-sm: 0 4px 12px rgba(27, 21, 35, 0.06);
+  --shadow-md: 0 10px 28px rgba(27, 21, 35, 0.12);
+  --shadow-primary: 0 8px 20px rgba(142, 0, 200, 0.25);
+  --shadow-device: 0 24px 64px rgba(13, 9, 20, 0.42);
+}
