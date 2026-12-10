@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#8E00C8">
+  <title>Kultfy — Benefício Cultural &amp; Hobbies Sem Mensalidade</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script src="js/mockData.js" defer></script>
+  <script src="js/state.js" defer></script>
+  <script src="js/ui.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+
+<body>
+  <div class="app-shell" id="appShell">
+    <!-- Tela 0: Onboarding / Login Corporativo -->
+    <section id="viewOnboarding" class="onboarding-screen" aria-label="Acesso Corporativo"></section>
+
+    <!-- Top Bar Fixa (56px) -->
+    <header class="topbar" id="appTopbar" hidden>
+      <button type="button" class="topbar__brand" data-action="goto-tab" data-tab="explorar"
+        aria-label="Kultfy — Ir para Explorar">
+        <img src="img/kultfy-logo.png" alt="Kultfy" class="topbar__logo">
+      </button>
+      <button type="button" class="credits-pill" id="topbarCreditsBtn" data-action="goto-tab" data-tab="carteira"
+        aria-label="Ver saldo na carteira">
+        <span aria-hidden="true">⚡</span>
+        <span id="topbarCreditsValue">150 créditos</span>
+      </button>
+    </header>
+
+    <!-- Área de Conteúdo Rolável -->
+    <main class="app-content" id="appContent" tabindex="-1" hidden></main>
+
+    <!-- Bottom Navigation Bar Fixa (68px) -->
+    <nav class="bottom-nav" id="bottomNav" aria-label="Navegação principal" hidden>
+      <button type="button" class="bottom-nav__item is-active" data-action="goto-tab" data-tab="explorar"
+        aria-current="page">
+        <span class="bottom-nav__icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+        </span>
+        <span>Explorar</span>
+      </button>
+
+      <button type="button" class="bottom-nav__item" data-action="goto-tab" data-tab="agenda">
+        <span class="bottom-nav__icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+          <span class="bottom-nav__badge" id="agendaNavBadge" hidden>0</span>
+        </span>
+        <span>Agenda</span>
+      </button>
+
+      <button type="button" class="bottom-nav__item" data-action="goto-tab" data-tab="carteira">
+        <span class="bottom-nav__icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M20 12V8H6a2 2 0 0 1-2-2c0-1.1.9-2 2-2h12v4"></path>
+            <path d="M4 6v12c0 1.1.9 2 2 2h14v-4"></path>
+            <path d="M18 12a2 2 0 0 0-2 2c0 1.1.9 2 2 2h4v-4h-4z"></path>
+          </svg>
+        </span>
+        <span>Carteira</span>
+      </button>
+
+      <button type="button" class="bottom-nav__item" data-action="goto-tab" data-tab="perfil">
+        <span class="bottom-nav__icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </span>
+        <span>Perfil</span>
+      </button>
+    </nav>
+
+    <!-- Camadas de Overlays (Contidas no App Shell) -->
+    <div id="sheetRoot" class="overlay-root" hidden></div>
+    <div id="modalRoot" class="overlay-root overlay-root--center" hidden></div>
+    <div id="toastRegion" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  </div>
+</body>
+
+</html>
